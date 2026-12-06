@@ -2,450 +2,380 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <meta name="description" content="Portfolio of Dos Hansel Sihombing - Robotics and Embedded Systems Engineer">
-    <meta name="keywords" content="robotics, embedded systems, UAV, drones, engineering, programming">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dos Hansel Sihombing, IoT Embedded and UAV Engineer. Computer Engineering at Universitas Brawijaya.">
+    <title>Dos Hansel Sihombing | IoT Embedded & UAV Engineer</title>
     <meta name="author" content="Dos Hansel Sihombing">
-    <title>Dos Hansel Sihombing | Robotics & Embedded Systems Engineer</title>
-    <link rel="stylesheet" href="./style.css">
-    <link rel="stylesheet" href="./mediaqueries.css">
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <meta name="keywords" content="IoT, embedded systems, UAV, drones, robotics, LoRa, ESP32, Universitas Brawijaya">
+    <meta name="theme-color" content="#0f0b2e">
+    <script>
+        // Apply the saved or system theme before the page paints, so there is no flash.
+        (function () {
+            var t = null;
+            try { t = localStorage.getItem('theme'); } catch (e) {}
+            if (t !== 'dark' && t !== 'light') t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            document.documentElement.setAttribute('data-theme', t);
+        })();
+    </script>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="icon" type="image/x-icon" href="./assets/favicon.ico">
+    <link rel="stylesheet" href="./style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js" defer></script>
 </head>
-<body>
-    <!-- Navigation -->
-    <header>
-        <nav id="desktop-nav">
-            <a href="index.html" class="logo">DOS<span class="logo-highlight">HANSEL</span></a>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
+<body data-page="home">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <header class="site-header">
+        <nav class="nav container" aria-label="Main">
+            <a href="./index.html" class="brand" translate="no">DOS<span>HANSEL</span></a>
+            <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+                <i class="fas fa-moon" aria-hidden="true"></i>
+            </button>
+            <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#journey">Journey</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#certifications">Certifications</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#recommendations">Recommendations</a></li>
+                <li><a href="#contact" class="nav-cta">Contact</a></li>
             </ul>
-            <button class="theme-toggle" id="themeToggle">
-                <i class="fas fa-moon"></i>
-            </button>
-        </nav>
-        
-        <nav id="hamburger-nav">
-            <a href="index.html" class="logo">DOS<span class="logo-highlight">HANSEL</span></a>
-            <div class="hamburger-menu">
-                <button class="hamburger-icon" aria-label="Toggle menu">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
-                <div class="menu-links">
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#skills">Skills</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#certifications">Certifications</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </div>
-            </div>
-            <button class="theme-toggle mobile-theme" id="themeToggleMobile">
-                <i class="fas fa-moon"></i>
-            </button>
         </nav>
     </header>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-container">
-            <div class="hero-content">
-                <p class="hero-subtitle">👋 Hello, I'm</p>
-                <h1 class="hero-title">Dos Hansel <span class="highlight">Sihombing</span></h1>
-                <h2 class="hero-role">Robotics & Embedded Systems Engineer</h2>
-                <p class="hero-description">
-                    I specialize in robotics programming, UAV systems, and embedded development. 
-                    Passionate about tackling engineering challenges by combining hardware-software 
-                    integration, electronics, and autonomous systems.
-                </p>
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">
-                        <i class="fas fa-robot"></i> View Projects
-                    </a>
-                    <a href="#contact" class="btn btn-secondary">
-                        <i class="fas fa-paper-plane"></i> Contact Me
-                    </a>
-                </div>
-                <div class="hero-stats">
-                    <div class="stat">
-                        <span class="stat-number">10+</span>
-                        <span class="stat-label">IoT & Robotics Projects</span>
-                    </div>
-                    <div class="stat">
-                        <span class="stat-number">3+</span>
-                        <span class="stat-label">Years Experience</span>
-                    </div>
-                    <div class="stat">
-                        <span class="stat-number">3.90</span>
-                        <span class="stat-label">GPA / 4.00</span>
-                    </div>
-                </div>
-            </div>
-            <div class="hero-image">
-                <div class="image-container">
-                    <img src="./assets/Profile_pic.jpg" alt="Dos Hansel Sihombing" class="profile-image">
-                    <div class="image-decoration"></div>
-                </div>
-                <div class="floating-icons">
-                    <div class="icon-float iot" title="IoT & Embedded Systems">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24">
-                            <path d="M0 0h24v24H0z" fill="none" />
-                            <path fill="currentColor" d="M5 13v9H3v-9Zm18 0v2h-2v7h-2v-7h-2v-2Zm-11-2a7.54 7.54 0 0 1 3.96 1.149l1.447-1.45A9.5 9.5 0 0 0 12 9a9.36 9.36 0 0 0-5.333 1.68l1.449 1.453A7.36 7.36 0 0 1 12 11" />
-                            <path fill="currentColor" d="M12 7a11.5 11.5 0 0 1 6.834 2.27l1.427-1.43A13.48 13.48 0 0 0 12 5a13.33 13.33 0 0 0-8.186 2.822l1.426 1.43A11.34 11.34 0 0 1 12 7" />
-                            <path fill="currentColor" d="M12 3a15.47 15.47 0 0 1 9.687 3.41l1.427-1.429A17.43 17.43 0 0 0 .96 4.964l1.427 1.429A15.33 15.33 0 0 1 12 3m0 10a4.5 4.5 0 1 0 4.5 4.5A4.5 4.5 0 0 0 12 13m0 7a2.5 2.5 0 1 1 2.5-2.5A2.5 2.5 0 0 1 12 20" />
-                        </svg>
-                    </div>
-                    <div class="icon-float network" title="Network & Communication">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 20 20">
-                            <path d="M0 0h20v20H0z" fill="none" />
-                            <path fill="currentColor" d="M10 20a10 10 0 1 1 0-20a10 10 0 0 1 0 20m7.75-8a8 8 0 0 0 0-4h-3.82a29 29 0 0 1 0 4zm-.82 2h-3.22a14.4 14.4 0 0 1-.95 3.51A8.03 8.03 0 0 0 16.93 14m-8.85-2h3.84a24.6 24.6 0 0 0 0-4H8.08a24.6 24.6 0 0 0 0 4m.25 2c.41 2.4 1.13 4 1.67 4s1.26-1.6 1.67-4zm-6.08-2h3.82a29 29 0 0 1 0-4H2.25a8 8 0 0 0 0 4m.82 2a8.03 8.03 0 0 0 4.17 3.51c-.42-.96-.74-2.16-.95-3.51zm13.86-8a8.03 8.03 0 0 0-4.17-3.51c.42.96.74 2.16.95 3.51zm-8.6 0h3.34c-.41-2.4-1.13-4-1.67-4S8.74 3.6 8.33 6M3.07 6h3.22c.2-1.35.53-2.55.95-3.51A8.03 8.03 0 0 0 3.07 6" />
-                        </svg>
-                    </div>
-                    <div class="icon-float uav" title="UAV/Drone Systems">
-                        <i class="fas fa-helicopter"></i>
-                    </div>
-                    <div class="icon-float robot" title="Robotics & Automation">
-                        <i class="fas fa-robot"></i>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="scroll-indicator">
-            <a href="#about" class="scroll-down">
-                <i class="fas fa-chevron-down"></i>
-            </a>
-        </div>
-    </section>
+    <main id="main">
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+            <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+            <div class="hero-grid-bg" aria-hidden="true"></div>
+            <canvas class="hero-net" aria-hidden="true"></canvas>
+            <div class="hero-spot" aria-hidden="true"></div>
+            <button class="motion-toggle" type="button" aria-pressed="false"><i class="fas fa-pause" aria-hidden="true"></i><span>Pause animations</span></button>
 
-    <!-- About Section -->
-    <section id="about" class="section">
-        <div class="container">
-            <div class="section-header">
-                <p class="section-subtitle">Get to Know</p>
-                <h2 class="section-title">About <span class="highlight">Me</span></h2>
-            </div>
-            <div class="about-content">
-                <div class="about-image">
-                    <div class="image-frame">
-                        <img src="./assets/about-me.jpg" alt="Dos Hansel Sihombing">
-                    </div>
-                </div>
-                <div class="about-text">
-                    <h3>Creating Digital & Physical Systems That Matter</h3>
-                    <p>
-                        I'm a passionate Robotics and Embedded Systems Engineer with hands-on experience 
-                        in UAV development, microcontrollers, and laboratory assistance. Currently pursuing 
-                        Computer Engineering at University of Brawijaya. I have demonstrated 
-                        proficiency in embedded system programming, UAV research and development, and mentoring 
-                        through practicum assistantship.
+            <div class="container hero-inner">
+                <div class="hero-text">
+                    <p class="pill"><span class="pill-dot"></span> IoT Embedded &amp; UAV Engineer</p>
+                    <h1>Dos Hansel <span class="grad-text">Sihombing</span></h1>
+                    <p class="typed-line"><span class="sr-only">Firmware for drones, telemetry over LoRa, robots that balance, IoT end to end, teams that ship.</span><span class="prompt" aria-hidden="true">&gt;_</span> <span class="typer" aria-hidden="true" data-words="Firmware for drones.|Telemetry over LoRa.|Robots that balance.|IoT, end to end.|Teams that ship.">Firmware for drones.</span><span class="caret" aria-hidden="true"></span></p>
+                    <p class="intro">
+                        I build the electronics and firmware behind drones, robots and IoT devices.
+                        Computer Engineering at Universitas Brawijaya, Malang.
                     </p>
-                    <div class="about-details">
-                        <div class="detail-item">
-                            <i class="fas fa-user-graduate"></i>
-                            <div>
-                                <h4>Education</h4>
-                                <p>Computer Engineering<br>University of Brawijaya</p>
-                            </div>
-                        </div>
-                        <div class="detail-item">
-                            <i class="fas fa-briefcase"></i>
-                            <div>
-                                <h4>Experience</h4>
-                                <p>2+ Years<br>Robotics & Embedded Systems</p>
-                            </div>
-                        </div>
-                        <div class="detail-item">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <div>
-                                <h4>Location</h4>
-                                <p>Malang, Indonesia</p>
-                            </div>
-                        </div>
-                        <div class="detail-item">
-                            <i class="fas fa-language"></i>
-                            <div>
-                                <h4>Languages</h4>
-                                <p>Indonesian & English</p>
-                            </div>
-                        </div>
+                    <div class="actions">
+                        <a class="btn btn-light" href="#projects"><i class="fas fa-rocket" aria-hidden="true"></i> See my work</a>
+                        <a class="btn btn-glass" href="./assets/CV_Dos%20Hansel%20Sihombing.pdf" download><i class="fas fa-download" aria-hidden="true"></i> Download CV</a>
                     </div>
-                    <a href="./assets/CV_Dos Hansel Sihombing.pdf" class="btn btn-outline" download>
-                        <i class="fas fa-download"></i> Download CV
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Recommendations Section -->
-    <section id="recommendations" class="section bg-light">
-        <div class="container">
-            <div class="section-header">
-                <p class="section-subtitle">What People Say</p>
-                <h2 class="section-title">Recommendations</h2>
-            </div>
-            <div class="recommendations-grid">
-                <div class="recommendation-card">
-                    <div class="recommendation-quote">
-                        <i class="fas fa-quote-left"></i>
-                    </div>
-                    <p class="recommendation-text">Hansel has the characteristics of a good leader. He is able to manage tasks and have a good sense to initiate discussions with our clients if needed. He is the type of person one would be comfortable delegating tasks to even in projects that's not within his line of expertise. That's why I recommend Hansel for a lot of tasks handling.</p>
-                    <div class="recommendation-footer">
-                        <div class="recommendation-avatar">
-                            <img src="./assets/recommendations/ahmad-fauzan.jpg" alt="Ahmad Fauzan Mansur" loading="lazy" onerror="this.remove()">
-                            <span class="avatar-initial">AM</span>
-                        </div>
-                        <div>
-                            <h4>Ahmad Fauzan Mansur</h4>
-                            <p>AIoT Engineer @XLSmart</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="recommendation-card">
-                    <div class="recommendation-quote">
-                        <i class="fas fa-quote-left"></i>
-                    </div>
-                    <p class="recommendation-text">Hansel consistently demonstrates professionalism, strong ownership, and a passion for continuous learning. He collaborates seamlessly across organizations, communicates effectively, and is always ready to embrace new challenges. I strongly recommend Hansel for any opportunity.</p>
-                    <div class="recommendation-footer">
-                        <div class="recommendation-avatar">
-                            <img src="./assets/recommendations/novi-arian.jpg" alt="Novi Arian" loading="lazy" onerror="this.remove()">
-                            <span class="avatar-initial">NA</span>
-                        </div>
-                        <div>
-                            <h4>Novi Arian, ST., M.S.M</h4>
-                            <p>Innovation &amp; Commercialization Executive | IoT, AI &amp; Digital Business Leader</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="recommendation-card">
-                    <div class="recommendation-quote">
-                        <i class="fas fa-quote-left"></i>
-                    </div>
-                    <p class="recommendation-text">I had the pleasure of working with Hansel during his IoT internship at XLSmart. He contributed actively to our IoT development and testing, while also standing out with his strong public speaking and technical presentation skills. Highly recommended!</p>
-                    <div class="recommendation-footer">
-                        <div class="recommendation-avatar">
-                            <img src="./assets/recommendations/ocktapiana-aulia.jpg" alt="Ocktapiana Aulia" loading="lazy" onerror="this.remove()">
-                            <span class="avatar-initial">OA</span>
-                        </div>
-                        <div>
-                            <h4>Ocktapiana Aulia</h4>
-                            <p>New Ventures Development at PT. XL Axiata Tbk</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="recommendation-card">
-                    <div class="recommendation-quote">
-                        <i class="fas fa-quote-left"></i>
-                    </div>
-                    <p class="recommendation-text">Hansel is someone I can always rely on when it comes to IoT hardware and system integration. He's curious about the projects around him, actively gets involved, and isn't afraid to try things or make mistakes along the way. He also stays calm under pressure and keeps his focus on solving the problem.</p>
-                    <div class="recommendation-footer">
-                        <div class="recommendation-avatar">
-                            <img src="./assets/recommendations/faris-rafi.jpg" alt="Faris Rafi Pramana" loading="lazy" onerror="this.remove()">
-                            <span class="avatar-initial">FR</span>
-                        </div>
-                        <div>
-                            <h4>Faris Rafi Pramana</h4>
-                            <p>AIoT Engineer @XLSmart</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="section bg-light">
-        <div class="container">
-            <div class="section-header">
-                <p class="section-subtitle">My Capabilities</p>
-                <h2 class="section-title">Technical <span class="highlight">Skills</span></h2>
-            </div>
-            <div id="tools-container" class="skills-grid"></div>
-        </div>
-    </section>
-
-    <!-- Projects Section (Highlight 4 Projects) -->
-    <section id="projects" class="section">
-        <div class="container">
-            <div class="section-header">
-                <p class="section-subtitle">Featured Work</p>
-                <h2 class="section-title">Highlighted <span class="highlight">Projects</span></h2>
-            </div>
-            <div class="projects-grid"></div>
-            <div class="text-center" style="margin-top: 3rem;">
-                <a href="all-projects.html" class="btn btn-primary">
-                    <i class="fas fa-eye"></i> View All Projects
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Certifications Section (Highlight 4 Certifications) -->
-    <section id="certifications" class="section bg-light">
-        <div class="container">
-            <div class="section-header">
-                <p class="section-subtitle">Achievements</p>
-                <h2 class="section-title">Certifications <span class="highlight">& Awards</span></h2>
-            </div>
-            <div class="certifications-grid"></div>
-            <div class="text-center" style="margin-top: 3rem;">
-                <a href="all-certifications.html" class="btn btn-primary">
-                    <i class="fas fa-award"></i> View All Certifications
-                </a>
-            </div>
-        </div>
-    </section>
-
-<!-- Contact Section -->
-<section id="contact" class="section">
-    <div class="container">
-        <div class="section-header">
-            <p class="section-subtitle">Get In Touch</p>
-            <h2 class="section-title">Contact <span class="highlight">Me</span></h2>
-        </div>
-        <div class="contact-content">
-            <div class="contact-info">
-                <div class="contact-item">
-                    <div class="contact-icon">
-                        <i class="fas fa-envelope"></i>
-                    </div>
-                    <div>
-                        <h3>Email</h3>
-                        <p>doshansel3@gmail.com</p>
-                        <a href="mailto:doshansel3@gmail.com">Send Message</a>
-                    </div>
-                </div>
-                <div class="contact-item">
-                    <div class="contact-icon">
-                        <i class="fas fa-phone"></i>
-                    </div>
-                    <div>
-                        <h3>Phone</h3>
-                        <p>0822 9810 9822</p>
-                        <a href="tel:+6282298109822">Call Now</a>
-                    </div>
-                </div>
-                <div class="contact-item">
-                    <div class="contact-icon">
-                        <i class="fab fa-linkedin"></i>
-                    </div>
-                    <div>
-                        <h3>LinkedIn</h3>
-                        <p>dos-hansel-sihombing</p>
-                        <a href="https://linkedin.com/in/dos-hansel-sihombing/" target="_blank">Connect</a>
-                    </div>
-                </div>
-                <div class="contact-item">
-                    <div class="contact-icon">
-                        <i class="fab fa-github"></i>
-                    </div>
-                    <div>
-                        <h3>GitHub</h3>
-                        <p>Vannobble</p>
-                        <a href="https://github.com/Vannobble" target="_blank">View Projects</a>
-                    </div>
-                </div>
-                <div class="contact-social">
-                    <a href="https://linkedin.com/in/dos-hansel-sihombing/" target="_blank" class="social-link">
-                        <i class="fab fa-linkedin"></i>
-                    </a>
-                    <a href="https://github.com/vannobble" target="_blank" class="social-link">
-                        <i class="fab fa-github"></i>
-                    </a>
-                    <a href="https://www.instagram.com/don_hansel_dosson?igsh=MTdpc3J3MHU2Mzk0YQ==" target="_blank" class="social-link">
-                        <i class="fab fa-instagram"></i>
-                    </a>
-                </div>
-            </div>
-            
-            <form class="contact-form" id="contactForm">
-                <div class="form-group">
-                    <input type="text" name="name" id="contactName" placeholder="Your Name" required>
-                </div>
-                <div class="form-group">
-                    <input type="email" name="email" id="contactEmail" placeholder="Your Email" required>
-                </div>
-                <div class="form-group">
-                    <input type="text" name="subject" id="contactSubject" placeholder="Subject" required>
-                </div>
-                <div class="form-group">
-                    <textarea name="message" id="contactMessage" placeholder="Your Message" rows="5" required></textarea>
-                </div>
-                <button type="submit" class="btn btn-primary">
-                    <i class="fas fa-paper-plane"></i> Send Message
-                </button>
-            </form>
-        </div>
-    </div>
-</section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-logo">
-                    <h2>DOS<span class="logo-highlight">HANSEL</span></h2>
-                    <p>Creating innovative robotics and embedded systems solutions.</p>
-                </div>
-                <div class="footer-links">
-                    <h3>Quick Links</h3>
-                    <ul>
-                        <li><a href="#home">Home</a></li>
-                        <li><a href="#about">About</a></li>
-                        <li><a href="#skills">Skills</a></li>
-                        <li><a href="#projects">Projects</a></li>
-                        <li><a href="#certifications">Certifications</a></li>
-                        <li><a href="#contact">Contact</a></li>
+                    <ul class="stats">
+                        <li class="stat"><strong><span data-count="3">0</span>+</strong><span>Years in robotics &amp; embedded</span></li>
+                        <li class="stat"><strong><span data-count="2">0</span>×</strong><span>KRTI national finalist</span></li>
+                        <li class="stat"><strong><span data-count="3.90" data-decimals="2">0</span></strong><span>GPA out of 4.00</span></li>
                     </ul>
                 </div>
-                <div class="footer-links">
-                    <h3>Explore More</h3>
-                    <ul>
-                        <li><a href="all-projects.html">All Projects</a></li>
-                        <li><a href="all-certifications.html">All Certifications</a></li>
-                        <li><a href="./assets/CV_Dos Hansel Sihombing.pdf" download>Download CV</a></li>
-                    </ul>
+
+                <div class="hero-visual">
+                    <div class="photo-ring tilt">
+                        <div class="slides" id="heroSlides" role="button" aria-label="Photo 1 of 3: Portrait of Dos Hansel Sihombing. Press for the next photo." tabindex="0">
+                            <figure class="slide active">
+                                <img src="./assets/Profile_pic.jpg" alt="Portrait of Dos Hansel Sihombing" width="3324" height="4592" fetchpriority="high" style="object-position: center 25%">
+                            </figure>
+                            <figure class="slide" aria-hidden="true">
+                                <img src="./assets/hansel-xlsmart.jpg" alt="Hansel at the XLSMART office during his IoT internship" width="1200" height="1600" loading="lazy" style="object-position: 55% 60%">
+                                <figcaption><i class="fas fa-tower-broadcast" aria-hidden="true"></i> IoT internship, XLSMART</figcaption>
+                            </figure>
+                            <figure class="slide" aria-hidden="true">
+                                <img src="./assets/hansel-ub.jpg" alt="Hansel in the Universitas Brawijaya blazer" width="1200" height="1598" loading="lazy" style="object-position: center 20%">
+                                <figcaption><i class="fas fa-graduation-cap" aria-hidden="true"></i> Computer Engineering, UB</figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                    <div class="slide-controls" aria-hidden="true">
+                        <div class="slide-dots">
+                            <span class="slide-dot active"></span>
+                            <span class="slide-dot"></span>
+                            <span class="slide-dot"></span>
+                        </div>
+                    </div>
+                    <div class="float-badge badge-a">
+                        <span class="badge-icon gold"><i class="fas fa-trophy" aria-hidden="true"></i></span>
+                        <span><strong>KRTI 2025</strong><small>National finalist</small></span>
+                    </div>
+                    <div class="float-badge badge-b">
+                        <span class="badge-icon cyan"><i class="fas fa-tower-broadcast" aria-hidden="true"></i></span>
+                        <span><strong>XLSMART</strong><small>IoT Engineer Intern</small></span>
+                    </div>
                 </div>
-                <div class="footer-newsletter">
-                    <h3>Stay Updated</h3>
-                    <p>Subscribe for project updates and tutorials</p>
-                    <form class="newsletter-form">
-                        <input type="email" placeholder="Your Email" required>
-                        <button type="submit">
-                            <i class="fas fa-paper-plane"></i>
-                        </button>
+            </div>
+        </section>
+
+        <div class="marquee" role="region" aria-label="Skills and tools">
+            <div class="marquee-row"><div class="marquee-track"><span><i class="fas fa-microchip" aria-hidden="true"></i> ESP32</span><span><i class="fas fa-microchip" aria-hidden="true"></i> Arduino</span><span><i class="fas fa-memory" aria-hidden="true"></i> ATmega8535</span><span><i class="fas fa-code" aria-hidden="true"></i> C/C++</span><span><i class="fas fa-plug" aria-hidden="true"></i> RS485</span><span><i class="fas fa-network-wired" aria-hidden="true"></i> I2C · SPI · UART</span><span><i class="fas fa-wave-square" aria-hidden="true"></i> PWM</span><span><i class="fas fa-satellite-dish" aria-hidden="true"></i> LoRa</span><span><i class="fas fa-tower-cell" aria-hidden="true"></i> ZigBee</span><span><i class="fas fa-wifi" aria-hidden="true"></i> NB-IoT</span><span><i class="fas fa-diagram-project" aria-hidden="true"></i> Node-RED</span><span><i class="fas fa-chart-area" aria-hidden="true"></i> ThingsBoard</span><span><i class="fas fa-mobile-screen" aria-hidden="true"></i> Blynk</span><span><i class="fas fa-arrow-right-arrow-left" aria-hidden="true"></i> TCP / UDP</span><span aria-hidden="true"><i class="fas fa-microchip" aria-hidden="true"></i> ESP32</span><span aria-hidden="true"><i class="fas fa-microchip" aria-hidden="true"></i> Arduino</span><span aria-hidden="true"><i class="fas fa-memory" aria-hidden="true"></i> ATmega8535</span><span aria-hidden="true"><i class="fas fa-code" aria-hidden="true"></i> C/C++</span><span aria-hidden="true"><i class="fas fa-plug" aria-hidden="true"></i> RS485</span><span aria-hidden="true"><i class="fas fa-network-wired" aria-hidden="true"></i> I2C · SPI · UART</span><span aria-hidden="true"><i class="fas fa-wave-square" aria-hidden="true"></i> PWM</span><span aria-hidden="true"><i class="fas fa-satellite-dish" aria-hidden="true"></i> LoRa</span><span aria-hidden="true"><i class="fas fa-tower-cell" aria-hidden="true"></i> ZigBee</span><span aria-hidden="true"><i class="fas fa-wifi" aria-hidden="true"></i> NB-IoT</span><span aria-hidden="true"><i class="fas fa-diagram-project" aria-hidden="true"></i> Node-RED</span><span aria-hidden="true"><i class="fas fa-chart-area" aria-hidden="true"></i> ThingsBoard</span><span aria-hidden="true"><i class="fas fa-mobile-screen" aria-hidden="true"></i> Blynk</span><span aria-hidden="true"><i class="fas fa-arrow-right-arrow-left" aria-hidden="true"></i> TCP / UDP</span></div></div>
+            <div class="marquee-row"><div class="marquee-track reverse"><span><i class="fas fa-plane" aria-hidden="true"></i> MAVLink</span><span><i class="fas fa-gauge-high" aria-hidden="true"></i> PID Control</span><span><i class="fas fa-compass" aria-hidden="true"></i> MPU6050</span><span><i class="fas fa-gears" aria-hidden="true"></i> Motor Driver</span><span><i class="fas fa-shield-halved" aria-hidden="true"></i> Failsafe Logic</span><span><i class="fab fa-python" aria-hidden="true"></i> Python</span><span><i class="fas fa-eye" aria-hidden="true"></i> OpenCV</span><span><i class="fas fa-crosshairs" aria-hidden="true"></i> YOLOv5</span><span><i class="fas fa-brain" aria-hidden="true"></i> PyTorch</span><span><i class="fas fa-brain" aria-hidden="true"></i> TensorFlow</span><span><i class="fas fa-hand" aria-hidden="true"></i> MediaPipe</span><span><i class="fas fa-flask" aria-hidden="true"></i> Flask</span><span><i class="fas fa-wave-square" aria-hidden="true"></i> MATLAB / FFT</span><span class="lead"><i class="fas fa-people-group" aria-hidden="true"></i> Team Management</span><span class="lead"><i class="fas fa-user-plus" aria-hidden="true"></i> Recruitment &amp; Training</span><span class="lead"><i class="fas fa-list-check" aria-hidden="true"></i> Project Planning</span><span class="lead"><i class="fas fa-chalkboard-user" aria-hidden="true"></i> Mentoring</span><span class="lead"><i class="fas fa-microphone" aria-hidden="true"></i> Public Speaking</span><span aria-hidden="true"><i class="fas fa-plane" aria-hidden="true"></i> MAVLink</span><span aria-hidden="true"><i class="fas fa-gauge-high" aria-hidden="true"></i> PID Control</span><span aria-hidden="true"><i class="fas fa-compass" aria-hidden="true"></i> MPU6050</span><span aria-hidden="true"><i class="fas fa-gears" aria-hidden="true"></i> Motor Driver</span><span aria-hidden="true"><i class="fas fa-shield-halved" aria-hidden="true"></i> Failsafe Logic</span><span aria-hidden="true"><i class="fab fa-python" aria-hidden="true"></i> Python</span><span aria-hidden="true"><i class="fas fa-eye" aria-hidden="true"></i> OpenCV</span><span aria-hidden="true"><i class="fas fa-crosshairs" aria-hidden="true"></i> YOLOv5</span><span aria-hidden="true"><i class="fas fa-brain" aria-hidden="true"></i> PyTorch</span><span aria-hidden="true"><i class="fas fa-brain" aria-hidden="true"></i> TensorFlow</span><span aria-hidden="true"><i class="fas fa-hand" aria-hidden="true"></i> MediaPipe</span><span aria-hidden="true"><i class="fas fa-flask" aria-hidden="true"></i> Flask</span><span aria-hidden="true"><i class="fas fa-wave-square" aria-hidden="true"></i> MATLAB / FFT</span><span class="lead" aria-hidden="true"><i class="fas fa-people-group" aria-hidden="true"></i> Team Management</span><span class="lead" aria-hidden="true"><i class="fas fa-user-plus" aria-hidden="true"></i> Recruitment &amp; Training</span><span class="lead" aria-hidden="true"><i class="fas fa-list-check" aria-hidden="true"></i> Project Planning</span><span class="lead" aria-hidden="true"><i class="fas fa-chalkboard-user" aria-hidden="true"></i> Mentoring</span><span class="lead" aria-hidden="true"><i class="fas fa-microphone" aria-hidden="true"></i> Public Speaking</span></div></div>
+        </div>
+
+        <!-- JOURNEY -->
+        <section id="journey" class="section section-tint">
+            <div class="container">
+                <header class="section-head center reveal">
+                    <span class="eyebrow">01 · Journey</span>
+                    <h2>My journey so far</h2>
+                    <p>Three years of building, competing, teaching and organizing, often all at once.</p>
+                </header>
+
+                <div class="journey">
+                    <div class="year-pill reveal">2023</div>
+                    <article class="tilt j-card left reveal">
+                        <span class="j-icon blue"><i class="fas fa-graduation-cap" aria-hidden="true"></i></span>
+                        <div>
+                            <p class="j-date">Aug 2023</p>
+                            <h3>Started Computer Engineering</h3>
+                            <p class="j-org">Universitas Brawijaya</p>
+                        </div>
+                    </article>
+
+                    <div class="year-pill reveal">2024</div>
+                    <article class="tilt j-card left reveal">
+                        <span class="j-icon violet"><i class="fas fa-helicopter" aria-hidden="true"></i></span>
+                        <div>
+                            <p class="j-date">Feb – Dec 2024</p>
+                            <h3>Programming staff, Quadcopter</h3>
+                            <p class="j-org">ROBOTIIK FILKOM UB</p>
+                            <p>Computer vision and machine learning research with YOLOv5, TensorFlow and OpenCV.</p>
+                        </div>
+                    </article>
+                    <article class="tilt j-card right reveal">
+                        <span class="j-icon gold"><i class="fas fa-trophy" aria-hidden="true"></i></span>
+                        <div>
+                            <p class="j-date">Apr – Dec 2024</p>
+                            <h3>KRTI 2024 national finalist</h3>
+                            <p class="j-org">Aerokreasi UB, Fixed Wing division</p>
+                            <p>Collected the dataset and trained PyTorch models for the UAV’s vision system.</p>
+                        </div>
+                    </article>
+                    <article class="tilt j-card left reveal">
+                        <span class="j-icon green"><i class="fas fa-chalkboard-user" aria-hidden="true"></i></span>
+                        <div>
+                            <p class="j-date">Aug – Dec 2024</p>
+                            <h3>Teaching assistant, Digital Systems</h3>
+                            <p class="j-org">RES Lab</p>
+                        </div>
+                    </article>
+
+                    <div class="year-pill reveal">2025</div>
+                    <article class="tilt j-card left reveal">
+                        <span class="j-icon pink"><i class="fas fa-users" aria-hidden="true"></i></span>
+                        <div>
+                            <p class="j-date">Jan – Dec 2025</p>
+                            <h3>Human Resources Development</h3>
+                            <p class="j-org">ROBOTIIK, Quadcopter division</p>
+                            <p>Ran recruitment, training and performance evaluation for the division.</p>
+                        </div>
+                    </article>
+                    <article class="tilt j-card right featured reveal">
+                        <span class="j-icon gold"><i class="fas fa-trophy" aria-hidden="true"></i></span>
+                        <div>
+                            <p class="j-date">Jan – Oct 2025</p>
+                            <h3>KRTI 2025 national finalist</h3>
+                            <p class="j-org">Aerokreasi UB, Technology Development</p>
+                            <p>Built the hardware and software of a redundant LoRa telemetry system and its packet protocol.</p>
+                            <img src="./assets/about-me.jpg" alt="Hansel at KRTI 2025 holding the telemetry module" width="900" height="1234" loading="lazy">
+                        </div>
+                    </article>
+                    <article class="tilt j-card left reveal">
+                        <span class="j-icon green"><i class="fas fa-chalkboard-user" aria-hidden="true"></i></span>
+                        <div>
+                            <p class="j-date">Jan – Dec 2025</p>
+                            <h3>Teaching assistant, then lead TA</h3>
+                            <p class="j-org">RES Lab</p>
+                            <p>Advanced Electronic Circuits, then led the Microprocessor and Microcontroller practicum.</p>
+                        </div>
+                    </article>
+
+                    <div class="year-pill now reveal">2026</div>
+                    <article class="tilt j-card left reveal">
+                        <span class="j-icon cyan"><i class="fas fa-tower-broadcast" aria-hidden="true"></i></span>
+                        <div>
+                            <p class="j-date">Mar – Jul 2026</p>
+                            <h3>IoT Engineer Intern</h3>
+                            <p class="j-org">PT XLSMART Telecom Sejahtera Tbk, Jakarta</p>
+                            <p>IoT development and testing, and technical presentations to the team.</p>
+                        </div>
+                    </article>
+                    <article class="tilt j-card right reveal">
+                        <span class="j-icon pink"><i class="fas fa-flag" aria-hidden="true"></i></span>
+                        <div>
+                            <p class="j-date">Jan – Dec 2026</p>
+                            <h3>Project Manager, Atyabrama</h3>
+                            <p class="j-org">ROBOTIIK FILKOM UB</p>
+                            <p>Leading research, development and competition programs for the team.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects" class="section">
+            <div class="container">
+                <header class="section-head center reveal">
+                    <span class="eyebrow">02 · Projects</span>
+                    <h2>Featured projects</h2>
+                    <p>From sensor to firmware to a result I can measure.</p>
+                </header>
+
+                <div class="bento">
+                    <article class="tilt p-card p-hero reveal">
+                        <img src="./assets/Lora.jpeg" alt="LoRa telemetry module" width="2268" height="4032" loading="lazy">
+                        <div class="p-overlay">
+                            <ul class="chips"><li>ESP32</li><li>LoRa</li><li>MAVLink</li></ul>
+                            <h3>Redundant telemetry using LoRa</h3>
+                            <p>A backup link for UAVs: an ESP32 reads MAVLink and sends altitude, GPS, battery and status over LoRa, with signal-quality monitoring and packet validation.</p>
+                            <div class="p-actions">
+                                <button class="p-link" data-project="lora-telemetry"><i class="fas fa-circle-info" aria-hidden="true"></i> Details</button>
+                                <a class="p-link" href="https://github.com/Vannobble/Lora-Telemetry-Redundant" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> Code</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="tilt p-card reveal">
+                        <div class="p-img"><img src="./assets/Self_Balancing.jpg" alt="Self-balancing robot" width="1815" height="2541" loading="lazy"></div>
+                        <div class="p-body">
+                            <ul class="chips light"><li>Arduino</li><li>MPU6050</li><li>PID</li></ul>
+                            <h3>Self-balancing robot</h3>
+                            <p>Stays upright with an IMU and PID control, tuned with Ziegler-Nichols and by hand.</p>
+                            <div class="p-actions">
+                                <button class="p-link dark" data-project="self-balancing-robot"><i class="fas fa-circle-info" aria-hidden="true"></i> Details</button>
+                                <a class="p-link dark" href="https://youtube.com/shorts/IcyV9gzD1IM" target="_blank" rel="noopener noreferrer"><i class="fas fa-play" aria-hidden="true"></i> Demo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="tilt p-card reveal">
+                        <div class="p-img"><img src="./assets/Conveyor1.jpg" alt="Tomato sorting conveyor" width="3024" height="4032" loading="lazy"></div>
+                        <div class="p-body">
+                            <ul class="chips light"><li>TCS34725</li><li>Servo</li><li>I2C</li></ul>
+                            <h3>Automatic tomato sorting</h3>
+                            <p>Sorts by ripeness with redundant color sensors and majority-vote fault tolerance.</p>
+                            <div class="p-actions">
+                                <button class="p-link dark" data-project="automatic-sorting-tomato"><i class="fas fa-circle-info" aria-hidden="true"></i> Details</button>
+                                <a class="p-link dark" href="https://youtu.be/FzkuUr0Q4Jc" target="_blank" rel="noopener noreferrer"><i class="fas fa-play" aria-hidden="true"></i> Demo</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="center-btn reveal">
+                    <a class="btn btn-primary" href="./all-projects.html">See all projects <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CERTIFICATIONS -->
+        <section id="certifications" class="section section-tint">
+            <div class="container">
+                <header class="section-head center reveal">
+                    <span class="eyebrow">03 · Certifications</span>
+                    <h2>Certifications &amp; awards</h2>
+                    <p>Recognition from national competitions, industry and intellectual property registration.</p>
+                </header>
+                <div class="certs" data-certs="featured">
+                    <p class="loading">Loading certificates…</p>
+                </div>
+                <div class="center-btn reveal">
+                    <a class="btn btn-primary" href="./all-certifications.html">See all certificates <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- RECOMMENDATIONS -->
+        <section id="recommendations" class="section section-dark">
+            <div class="hero-glow hero-glow-3" aria-hidden="true"></div>
+            <div class="container">
+                <header class="section-head center reveal">
+                    <span class="eyebrow">04 · Recommendations</span>
+                    <h2>What people I’ve worked with say</h2>
+                </header>
+
+                <figure class="big-quote reveal">
+                    <i class="fas fa-quote-left q-mark" aria-hidden="true"></i>
+                    <blockquote>Hansel consistently demonstrates professionalism, strong ownership, and a passion for continuous learning. He collaborates seamlessly across organizations, communicates effectively, and is always ready to embrace new challenges. I strongly recommend Hansel for any opportunity.</blockquote>
+                    <figcaption>
+                        <span class="avatar">NA</span>
+                        <span><strong>Novi Arian, ST., M.S.M</strong><small>Innovation &amp; Commercialization Executive | IoT, AI &amp; Digital Business Leader</small></span>
+                    </figcaption>
+                </figure>
+
+                <div class="glass-quotes">
+                    <figure class="glass spot reveal">
+                        <blockquote>“Hansel is someone I can always rely on when it comes to IoT hardware and system integration. He’s curious about the projects around him, actively gets involved, stays calm under pressure and keeps his focus on solving the problem.”</blockquote>
+                        <figcaption><span class="avatar">FR</span><span><strong>Faris Rafi Pramana</strong><small>AIoT Engineer, XLSmart</small></span></figcaption>
+                    </figure>
+                    <figure class="glass spot reveal">
+                        <blockquote>“Hansel has the characteristics of a good leader. He is able to manage tasks and has a good sense to initiate discussions with our clients if needed. He is the type of person one would be comfortable delegating tasks to.”</blockquote>
+                        <figcaption><span class="avatar">AM</span><span><strong>Ahmad Fauzan Mansur</strong><small>AIoT Engineer, XLSmart</small></span></figcaption>
+                    </figure>
+                    <figure class="glass spot reveal">
+                        <blockquote>“I had the pleasure of working with Hansel during his IoT internship at XLSmart. He contributed actively to our IoT development and testing, while also standing out with his strong public speaking and technical presentation skills.”</blockquote>
+                        <figcaption><span class="avatar">OA</span><span><strong>Ocktapiana Aulia</strong><small>New Ventures Development, PT XL Axiata Tbk</small></span></figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="cta reveal">
+                    <div>
+                        <h2>Let’s build something together</h2>
+                        <p>I’m open to <strong>internships</strong>, <strong>full-time roles</strong> and <strong>collaborations</strong> in embedded systems, IoT and UAV engineering.</p>
+                        <a class="cta-mail" href="mailto:doshansel3@gmail.com"><i class="fas fa-envelope" aria-hidden="true"></i> doshansel3@gmail.com</a>
+                        <div class="socials">
+                            <a href="https://linkedin.com/in/dos-hansel-sihombing/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+                            <a href="https://github.com/Vannobble" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+                            <a href="https://www.instagram.com/don_hansel_dosson" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                    <form class="contact-form" id="contactForm" novalidate>
+                        <label>Name<input type="text" name="name" autocomplete="name" required aria-describedby="err-name"><span class="field-error" id="err-name"></span></label>
+                        <label>Email<input type="email" name="email" autocomplete="email" inputmode="email" spellcheck="false" required aria-describedby="err-email"><span class="field-error" id="err-email"></span></label>
+                        <label>Message<textarea name="message" rows="4" required aria-describedby="err-message"></textarea><span class="field-error" id="err-message"></span></label>
+                        <input type="hidden" name="subject" value="Portfolio contact">
+                        <input type="hidden" name="time" value="">
+                        <button class="btn btn-light" type="submit"><i class="fas fa-paper-plane" aria-hidden="true"></i> Send message</button>
+                        <p class="form-note" role="status" aria-live="polite"></p>
                     </form>
                 </div>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2026 Dos Hansel Sihombing. Made with ❤️.</p>
-                <div class="footer-social">
-                    <a href="https://linkedin.com/in/dos-hansel-sihombing/" target="_blank"><i class="fab fa-linkedin"></i></a>
-                    <a href="https://github.com/vannobble" target="_blank"><i class="fab fa-github"></i></a>
-                </div>
-            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <a href="./index.html" class="brand" translate="no">DOS<span>HANSEL</span></a>
+            <nav class="footer-links" aria-label="Footer">
+                <a href="./all-projects.html">All projects</a>
+                <a href="./all-certifications.html">All certificates</a>
+                <a href="./assets/CV_Dos%20Hansel%20Sihombing.pdf" download>Download CV</a>
+            </nav>
+            <p>&copy; 2026 Dos Hansel Sihombing. Built in Malang.</p>
         </div>
     </footer>
 
-    <!-- Back to Top Button -->
-    <button id="backToTop" class="back-to-top">
-        <i class="fas fa-chevron-up"></i>
-    </button>
+    <a href="#main" class="to-top" aria-label="Back to top"><i class="fas fa-arrow-up" aria-hidden="true"></i></a>
 
-    <script src="./scripts/theme.js"></script>
+    <div class="modal" id="projectModal" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle"></div>
+    </div>
+
     <script src="./scripts/content-config.js"></script>
-    <script src="./scripts/content-loader.js"></script>
-    <script src="script.js"></script>
+    <script src="./script.js"></script>
 </body>
 </html>
-
-

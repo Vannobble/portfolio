@@ -3,82 +3,95 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>All Projects | Dos Hansel Sihombing</title>
-    <link rel="stylesheet" href="./style.css">
-    <link rel="stylesheet" href="./all-projects.css">
-    <link rel="stylesheet" href="./mediaqueries.css">
+    <meta name="description" content="All projects by Dos Hansel Sihombing: embedded systems, IoT, robotics and AI.">
+    <title>All projects | Dos Hansel Sihombing</title>
+    <meta name="author" content="Dos Hansel Sihombing">
+    <meta name="keywords" content="IoT, embedded systems, UAV, drones, robotics, LoRa, ESP32, Universitas Brawijaya">
+    <meta name="theme-color" content="#0f0b2e">
+    <script>
+        // Apply the saved or system theme before the page paints, so there is no flash.
+        (function () {
+            var t = null;
+            try { t = localStorage.getItem('theme'); } catch (e) {}
+            if (t !== 'dark' && t !== 'light') t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            document.documentElement.setAttribute('data-theme', t);
+        })();
+    </script>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
 </head>
-<body>
-    <header>
-        <nav id="desktop-nav">
-            <a href="index.html" class="logo">DOS<span class="logo-highlight">HANSEL</span></a>
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="index.html#projects">Projects</a></li>
-                <li><a href="index.html#certifications">Certifications</a></li>
-            </ul>
-            <button class="theme-toggle" id="themeToggle">
-                <i class="fas fa-moon"></i>
+<body data-page="projects">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <header class="site-header">
+        <nav class="nav container" aria-label="Main">
+            <a href="./index.html" class="brand" translate="no">DOS<span>HANSEL</span></a>
+            <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+                <i class="fas fa-moon" aria-hidden="true"></i>
             </button>
-        </nav>
-        
-        <nav id="hamburger-nav">
-            <a href="index.html" class="logo">DOS<span class="logo-highlight">HANSEL</span></a>
-            <div class="hamburger-menu">
-                <div class="hamburger-icon">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
-                <div class="menu-links">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="index.html#projects">Projects</a></li>
-                    <li><a href="index.html#certifications">Certifications</a></li>
-                    <li>
-                        <button class="theme-toggle mobile-theme" id="themeToggleMobile">
-                            <i class="fas fa-moon"></i> Toggle Theme
-                        </button>
-                    </li>
-                </div>
-                <button class="theme-toggle mobile-theme" id="themeToggleMobileOutside">
-                    <i class="fas fa-moon"></i>
-                </button>
-            </div>
+            <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="./index.html#journey">Journey</a></li>
+                <li><a href="./index.html#projects">Projects</a></li>
+                <li><a href="./index.html#certifications">Certifications</a></li>
+                <li><a href="./index.html#recommendations">Recommendations</a></li>
+                <li><a href="./index.html#contact" class="nav-cta">Contact</a></li>
+            </ul>
         </nav>
     </header>
 
-    <section class="section bg-light" id="all-projects" style="padding-top: 120px; padding-bottom: 60px;">
-        <div class="container">
-            <div class="section-header">
-                <h1 class="section-title">All <span class="highlight">Projects</span></h1>
-                <p class="section-description">Complete portfolio of my robotics, embedded systems, and programming projects</p>
+    <main id="main">
+        <section class="page-hero">
+            <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+            <div class="hero-grid-bg" aria-hidden="true"></div>
+            <div class="container">
+                <a class="back-link" href="./index.html"><i class="fas fa-arrow-left" aria-hidden="true"></i> Home</a>
+                <h1>All projects</h1>
+                <p class="intro">Everything I have built, from UAV telemetry to fuzzy-logic recommenders. Open a card for the full story: role, tools and result.</p>
             </div>
-            
-            <div class="text-center" style="margin-bottom: 3rem;">
-                <a href="https://github.com/Vannobble" target="_blank" class="btn btn-secondary">
-                    <i class="fab fa-github"></i> View All Projects on GitHub
-                </a>
-            </div>
-            
-            <div class="projects-grid"></div>
-            
-            <div class="text-center" style="margin-top: 3rem;">
-                <a href="index.html" class="btn btn-primary">
-                    <i class="fas fa-arrow-left"></i> Back to Home
-                </a>
-            </div>
-        </div>
-    </section>
-    
-    <!-- Back to Top Button -->
-    <button class="back-to-top" id="backToTop">
-        <i class="fas fa-chevron-up"></i>
-    </button>
+        </section>
 
-    <script src="./scripts/theme.js"></script>
+        <section class="section">
+            <div class="container">
+                <h2 class="sr-only">Project list</h2>
+                <div class="filters" role="group" aria-label="Filter">
+                    <button class="filter active" data-filter="all" aria-pressed="true">All</button>
+                    <button class="filter" data-filter="iot" aria-pressed="false">Embedded &amp; IoT</button>
+                    <button class="filter" data-filter="robotics" aria-pressed="false">Robotics</button>
+                    <button class="filter" data-filter="ai" aria-pressed="false">AI &amp; Software</button>
+                </div>
+                <p class="result-count" aria-live="polite"></p>
+                <div class="project-grid" data-projects="all"><p class="loading">Loading projects…</p></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <a href="./index.html" class="brand" translate="no">DOS<span>HANSEL</span></a>
+            <nav class="footer-links" aria-label="Footer">
+                <a href="./all-projects.html">All projects</a>
+                <a href="./all-certifications.html">All certificates</a>
+                <a href="./assets/CV_Dos%20Hansel%20Sihombing.pdf" download>Download CV</a>
+            </nav>
+            <p>&copy; 2026 Dos Hansel Sihombing. Built in Malang.</p>
+        </div>
+    </footer>
+
+    <a href="#" class="to-top" aria-label="Back to top"><i class="fas fa-arrow-up" aria-hidden="true"></i></a>
+
+    <div class="modal" id="projectModal" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle"></div>
+    </div>
+
     <script src="./scripts/content-config.js"></script>
-    <script src="./scripts/content-loader.js"></script>
+    <script src="./script.js"></script>
 </body>
 </html>
