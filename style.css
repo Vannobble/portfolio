@@ -264,6 +264,8 @@ a { color: inherit; }
 .big-quote blockquote { margin-top: 1rem; font-size: clamp(1.3rem, 2.5vw, 1.85rem); line-height: 1.45; font-weight: 500; }
 .big-quote figcaption { display: inline-flex; align-items: center; gap: .8rem; margin-top: 1.75rem; text-align: left; }
 .avatar { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; flex: none; font-weight: 700; font-size: .9rem; color: #fff; background: linear-gradient(135deg, #818cf8, #c084fc); }
+img.avatar { object-fit: cover; }
+.big-quote img.avatar { width: 56px; height: 56px; }
 figcaption strong { display: block; font-size: .95rem; }
 figcaption small { display: block; font-size: .8rem; color: #b8bce0; }
 
